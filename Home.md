@@ -77,7 +77,7 @@ Untuk menampilkan data, gunakan fungsi drawchart. Ini digunakan sebagai id peman
 
 Kemudian beralih ke controller. Buka file visin.php dalam folder controller. Tambahkan function index untuk menampilkan output
 
-<img src="https://github.com/rsramadhani/Visualisasi-Informasi/blob/master/8.png>
+<img src="https://github.com/rsramadhani/Visualisasi-Informasi/blob/master/8.png">
           
 Kemudian tambahkan function untuk grafik yang akan dibuat
 
