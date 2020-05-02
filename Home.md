@@ -48,7 +48,7 @@ Proses menggambar grafik dilakukan oleh fungsi drawChart(dataArray,type,containe
 Data dalam format Array yang diperoleh dari hasil parsing data yang diperoleh dari variabel PHP. Proses parsing data dilakukan menggunakan Javascript menggunakan fungsi JSON.parse().
 
 #### type
-Tipe chart yang digunakan (‘pie', ‘bar', ‘column')
+Tipe chart yang digunakan ('pie', 'bar', 'column', 'line', 'area')
 
 #### container
 
